@@ -4,42 +4,38 @@
     {
       "name": "context7",
       "source": "./plugins/context7",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "description": "Context7 MCP server with OAuth — up-to-date library and framework documentation for the agent.",
       "displayName": "Context7",
       "displayName_i18n": {
         "zh-CN": "Context7 文档助手"
       },
       "description_i18n": {
+        "en": "Context7 MCP server with OAuth — up-to-date library and framework documentation for the agent.",
         "zh-CN": "内置 OAuth 授权的 Context7 MCP 服务，为智能体提供最新的库与框架文档。"
       },
-      "category": "developer-tools"
-    },
-    {
-      "name": "deepwiki",
-      "source": "./plugins/deepwiki",
-      "version": "0.2.0",
-      "description": "DeepWiki MCP server for public GitHub repositories — AI-generated documentation and Q&A, no authentication required.",
-      "displayName": "DeepWiki",
-      "displayName_i18n": {
-        "zh-CN": "DeepWiki 仓库文档"
-      },
-      "description_i18n": {
-        "zh-CN": "面向公开 GitHub 仓库的 DeepWiki MCP 服务，提供 AI 生成的文档与问答，无需认证。"
+      "author": {
+        "name": "fangfuzha",
+        "url": "https://github.com/fangfuzha"
       },
       "category": "developer-tools"
     },
     {
       "name": "devin",
       "source": "./plugins/devin",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "description": "Devin MCP server with API key authentication — private repository wikis, wiki generation and the organization-wide devin_* tools.",
       "displayName": "Devin",
       "displayName_i18n": {
         "zh-CN": "Devin 私有模式"
       },
       "description_i18n": {
+        "en": "Devin MCP server with API key authentication — private repository wikis, wiki generation and the organization-wide devin_* tools.",
         "zh-CN": "支持 API Key 认证的 Devin MCP 服务：私有仓库文档、Wiki 生成以及组织级 devin_* 工具。"
+      },
+      "author": {
+        "name": "fangfuzha",
+        "url": "https://github.com/fangfuzha"
       },
       "category": "developer-tools"
     }

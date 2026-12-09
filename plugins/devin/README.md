@@ -1,11 +1,10 @@
 # Devin plugin
 
-The Devin MCP server (`https://mcp.devin.ai/mcp`): private repository wikis, wiki
-generation and the organization-wide `devin_*` tools.
+[中文文档](./README_CN.md)
 
-The public DeepWiki endpoint (`mcp.deepwiki.com/mcp`) is a separate plugin
-(`deepwiki`) — it needs no authentication and rejects any `Authorization` header,
-so the two must not be mixed in one server entry.
+The Devin MCP server (`https://mcp.devin.ai/mcp`): repository documentation for
+public **and** private repositories, wiki generation, and the organization-wide
+`devin_*` tools.
 
 ## Configuration
 
@@ -48,6 +47,32 @@ successful connection does not prove the key is valid.
 |---|---|---|
 | `api_key` | `Authorization: Bearer …` | Required. Authenticates the session. |
 | `org_id` | `X-Org-Id` | Selects the Devin organization the organization-scoped tools act in. Without it the server resolves the first organization the key belongs to; one request targets one organization. |
+
+## Security and side effects
+
+- **Network access**: every tool call is an HTTPS request to `https://mcp.devin.ai`.
+  Repository contents and the questions you ask are visible to Devin.
+- **Credentials**: the API key is sent on every request as a bearer token. It is
+  stored as a sensitive plugin setting in the client's own credential store; the
+  plugin ships no code that reads it beyond the MCP declaration, and the
+  repository contains no credential.
+- **Server-side effects**: `generate_wiki` and the organization `devin_*`
+  tools (sessions, automations, code scans, billing tags, integrations) change
+  state in the user's Devin organization. `generate_wiki` runs only on an
+  explicit request; the other tools act only when the user asks for them.
+- **No local execution**: the plugin contains no scripts, hooks or commands — it
+  is a manifest, one MCP declaration and one skill.
+- **No file writes**: nothing is written to the workspace or to the plugin
+  directory.
+
+## Attribution
+
+- The MCP endpoint `https://mcp.devin.ai/mcp` and the Devin and DeepWiki
+  services, documentation and trademarks are operated by **Cognition AI**.
+- This plugin is an unofficial, community-maintained integration. It is not
+  affiliated with, endorsed by, or sponsored by Cognition or Z.ai.
+- The plugin's own source code is MIT licensed (see `LICENSE`). The Devin
+  service is governed by Cognition's own terms and privacy policy.
 
 ## Files
 

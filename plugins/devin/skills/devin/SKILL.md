@@ -1,17 +1,17 @@
 ---
 name: devin
-description: Use when the user needs the Devin MCP server - private repository documentation, generating a repository wiki, listing the repositories DeepWiki has indexed, or running the organization-wide devin_* tools (sessions, automations, code scans, billing tags, integrations). Also use when a Devin tool call fails with an authentication, 401, or missing-organization error.
+description: Use when the user needs the Devin MCP server - repository documentation for public or private repositories, generating a repository wiki, listing the repositories DeepWiki has indexed, or running the organization-wide devin_* tools (sessions, automations, code scans, billing tags, integrations). Also use when a Devin tool call fails with an authentication, 401, or missing-organization error.
 ---
 
 # Devin MCP
 
-The Devin MCP server (`https://mcp.devin.ai/mcp`) covers everything the public
-DeepWiki endpoint does not: private repositories, wiki generation and the
+The Devin MCP server (`https://mcp.devin.ai/mcp`) provides repository
+documentation for public **and** private repositories, wiki generation and the
 organization-wide `devin_*` tools.
 
 ## Tools
 
-Wiki tools (same names as the public DeepWiki server):
+Wiki tools:
 
 | Tool | Purpose |
 |---|---|
@@ -61,6 +61,4 @@ or as a "not found" result — treat both as an organization problem first.
 
 ## Notes
 
-- Public repositories are better served by the `deepwiki` plugin (no
-  authentication, same wiki tools).
 - Verify specifics (signatures, options, versions) against the actual source.

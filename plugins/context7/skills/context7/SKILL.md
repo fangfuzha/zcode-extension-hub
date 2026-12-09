@@ -38,10 +38,9 @@ so unauthenticated calls get `401`.
 2. Read the inline error (same details in `~/.zcode/cli/log`, `mcp.oauth.*`).
    `MCP_OAUTH_INTERACTIVE_REQUIRED` means the login is still pending — finish it
    and retry; a rejected token needs the authorization opened again.
-3. If the account cannot be used, ask the user to set the plugin's `api_key`
-   (a `ctx7sk…` key from https://context7.com/dashboard) under
-   Plugin Management → context7 → settings. Never ask them to paste a key into
-   the chat.
+3. If the browser sign-in cannot be completed, ask the user to check their
+   Context7 account at https://context7.com/dashboard and retry the
+   authorization. Never ask them to paste a key into the chat.
 
 ## Scope
 
