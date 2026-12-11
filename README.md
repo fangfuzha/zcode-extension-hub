@@ -8,13 +8,8 @@ A local ZCode plugin marketplace. The repository root is the marketplace root:
 | Plugin | Description |
 |---|---|
 | [context7](plugins/context7) | Context7 MCP server with built-in OAuth — current library/framework documentation for the agent. |
+| [deepwiki](plugins/deepwiki) | DeepWiki MCP server — structured documentation and Q&A for public GitHub repositories. |
 | [devin](plugins/devin) | Devin MCP server with API key authentication — private repository wikis, wiki generation and the organization-wide `devin_*` tools. |
-
-The former `deepwiki` plugin was removed: `devin` serves the same wiki tools for
-public repositories and additionally covers private repositories, wiki generation
-and the organization-wide tools, so the two collided on tool names
-(`read_wiki_structure`, `read_wiki_contents`, `ask_wiki_question`) without adding
-capability.
 
 Both plugins are also submitted to the official marketplace
 ([zai-org/zcode-plugins](https://github.com/zai-org/zcode-plugins)) as community
@@ -51,6 +46,12 @@ plugins/
     .zcode-plugin/plugin.json     # plugin manifest
     .mcp.json                     # MCP server definition (HTTP + built-in OAuth)
     skills/context7/SKILL.md      # skill: workflow + auth troubleshooting
+    README.md / README_CN.md      # plugin docs (English / Chinese)
+    LICENSE                       # MIT
+  deepwiki/
+    .zcode-plugin/plugin.json     # plugin manifest
+    .mcp.json                     # MCP server definition (HTTP, no auth)
+    skills/deepwiki/SKILL.md      # skill: workflow + usage guide
     README.md / README_CN.md      # plugin docs (English / Chinese)
     LICENSE                       # MIT
   devin/

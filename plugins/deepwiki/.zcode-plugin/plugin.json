@@ -1,0 +1,23 @@
+{
+  "name": "deepwiki",
+  "description": "DeepWiki MCP server for ZCode: read structured documentation of public GitHub repositories and ask questions about them.",
+  "description_i18n": {
+    "en": "DeepWiki MCP server for ZCode: read structured documentation of public GitHub repositories and ask questions about them.",
+    "zh-CN": "DeepWiki MCP 服务：为 ZCode 智能体提供公开 GitHub 仓库的结构化文档阅读与问答能力。"
+  },
+  "version": "0.1.0",
+  "author": {
+    "name": "fangfuzha",
+    "url": "https://github.com/fangfuzha"
+  },
+  "license": "MIT",
+  "keywords": [
+    "deepwiki",
+    "documentation",
+    "mcp",
+    "github",
+    "wiki"
+  ],
+  "skills": "skills",
+  "mcpServers": "./.mcp.json"
+}
